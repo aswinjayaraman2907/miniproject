@@ -23,7 +23,6 @@ class Payroll extends Employee {
     Payroll(int empId, String name, double basicSalary) {
         super(empId, name, basicSalary);
     }
-
     void calculateSalary() {
         double totalSalary = basicSalary + hra + da;
 

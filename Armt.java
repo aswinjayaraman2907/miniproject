@@ -24,4 +24,3 @@ public class Armt{
         else
             System.out.println(original + " is Not an Armstrong Number");
     }
-}
